@@ -47,14 +47,16 @@
 
           home.packages = [
             pkgs.bvi
-            pkgs.diffoscope
+            # REVIEW: uncomment when fix lands
+            # pkgs.diffoscope
             pkgs.git-dive
             pkgs.git-town
             pkgs.gitg
             pkgs.gti
             pkgs.gitui
             pkgs.gitte
-            pkgs.gittyup
+            # REVIEW: uncomment when fix lands
+            # pkgs.gittyup
             pkgs.gource
             pkgs.lazygit
             pkgs.vbindiff
