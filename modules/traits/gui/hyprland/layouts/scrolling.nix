@@ -44,8 +44,9 @@
                   "SUPER + space" = "fit expand";
                   "SUPER + SHIFT + space" = "colresize +conf";
                   "SUPER + Return" = "promote";
-                  "SUPER + SHIFT + Return" = "colresize -conf";
-                  "SUPER + CONTROL + Return" = "colresize all 0.333";
+                  "SUPER + BackSpace" = "colresize 0.333";
+                  "SUPER + SHIFT + BackSpace" = "colresize -conf";
+                  "SUPER + CONTROL + BackSpace" = "colresize all 0.333";
                   "SUPER + ALT + space" = "inhibit_scroll";
 
                   "SUPER + comma" = "move -col";
