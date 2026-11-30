@@ -51,9 +51,6 @@
 
           users.${box.userName or "alice"}.imports = [
             self.homeModules.default
-
-            # REVIEW: drop when Home Manager catches up to track 27.05
-            { home.enableNixpkgsReleaseCheck = false; }
           ]
           ++ box.extraHomeModules;
         };
