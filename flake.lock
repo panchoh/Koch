@@ -173,11 +173,11 @@
     "doomdir": {
       "flake": false,
       "locked": {
-        "lastModified": 1789013649,
-        "narHash": "sha256-Ia2uyFi8NR/e1BeR25r8Uf6TL79w22zddtbeJH/hfOw=",
+        "lastModified": 1796038484,
+        "narHash": "sha256-qmIGj6ogGJUGgVYcaWiiFtacu8Dd0y0zg2/26nZxk8Y=",
         "owner": "panchoh",
         "repo": "doom",
-        "rev": "bf574b060a85cd67ead261f4f261ee83d3a6562a",
+        "rev": "4cd6eb1ab3936cf0cfb787bc3f908d5b2edcde35",
         "type": "github"
       },
       "original": {
