@@ -3,15 +3,26 @@
 
     nixosModules.default =
       {
+        config,
         lib,
+        pkgs,
         ...
       }:
 
+      let
+        cfg = config.traits.nh;
+      in
       {
         options.traits.nh = {
           enable = lib.mkEnableOption "NH" // {
             default = true;
           };
+        };
+
+        config = lib.mkIf cfg.enable {
+          environment.systemPackages = [
+            pkgs.dix # for the deploy user
+          ];
         };
       };
 
