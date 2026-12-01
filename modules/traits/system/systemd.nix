@@ -31,6 +31,8 @@
 
               enable = true;
 
+              sudo-shim.enable = true;
+
               persistentAuth = {
                 enable = true;
                 enableRemote = true;
