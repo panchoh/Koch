@@ -9,7 +9,6 @@
       config,
       nixosConfig,
       lib,
-      pkgs,
       ...
     }:
 

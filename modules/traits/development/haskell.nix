@@ -18,7 +18,6 @@
 
     homeModules.default =
       {
-        config,
         nixosConfig,
         lib,
         pkgs,
