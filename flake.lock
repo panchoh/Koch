@@ -17,11 +17,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796049205,
-        "narHash": "sha256-dvS7Mbx6iKwmsIjTCQs+g4u2eEckCqmsSD7OzEjohVA=",
+        "lastModified": 1796133432,
+        "narHash": "sha256-xZVi+/XcrNwOINKZpnx5LUDObLzY2KVPU0RgR6HGF0w=",
         "owner": "nix-community",
         "repo": "autofirma-nix",
-        "rev": "79ab0e4832410c09d5f22fd5a0788a93c80bf042",
+        "rev": "2b0ce08adeb15681061943aac32be936183731be",
         "type": "github"
       },
       "original": {
@@ -33,16 +33,16 @@
     "autofirma-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1747811913,
-        "narHash": "sha256-vk0I2wpaiwC5kY8R36i/1CLHGCtsl3scDcJ6qg1p50k=",
+        "lastModified": 1777469866,
+        "narHash": "sha256-76fimsQ/jV15pN+Kd/zBNt6gxKYkmGjcEBb8+XB0q7I=",
         "owner": "ctt-gob-es",
         "repo": "clienteafirma",
-        "rev": "1f29aa7a2aae8eda40a70fed79b0428153c78df8",
+        "rev": "b21246a85243571ac262a76d4d575c0e359a839c",
         "type": "github"
       },
       "original": {
         "owner": "ctt-gob-es",
-        "ref": "v1.9",
+        "ref": "v1.9.1",
         "repo": "clienteafirma",
         "type": "github"
       }
