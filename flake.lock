@@ -432,11 +432,11 @@
         "nixpkgs": []
       },
       "locked": {
-        "lastModified": 1796577332,
-        "narHash": "sha256-xo0XdSfj/8A0O2Gkf/wj/tfnlJAqLpXYeNNgGJUZYaY=",
+        "lastModified": 1796643662,
+        "narHash": "sha256-9SXUbEl5UbTR6OGx4DKfJmgZLZ7YJ0CQelK75dgEya0=",
         "owner": "marienz",
         "repo": "nix-doom-emacs-unstraightened",
-        "rev": "54e7689ae631c44ad76a4b36d288d53e5dc589b8",
+        "rev": "9c755ed82265bfcd7c684f5353650f0e0fad67d0",
         "type": "github"
       },
       "original": {
