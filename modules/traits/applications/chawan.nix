@@ -40,6 +40,7 @@
                 autofocus = true;
               };
 
+              # Redefine Web Search to use DuckDuckGo
               page."C-k" = "() => pager.load('ddg:')";
             };
           };
