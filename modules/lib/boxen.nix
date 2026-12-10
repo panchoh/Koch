@@ -185,6 +185,7 @@
 
             services.xserver.videoDrivers = [ "nvidia" ];
           }
+          { traits.epic.enable = true; }
           { traits.steam.enable = true; }
           { traits.heroic.enable = true; }
         ];
