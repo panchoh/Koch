@@ -186,6 +186,7 @@
             # pkgs.nheko
             # pkgs.fractal
             pkgs.session-desktop
+            pkgs.simplex-chat-desktop
 
             pkgs.wormhole-william
 
