@@ -143,7 +143,8 @@
 
             pkgs.whois
 
-            pkgs.pdf4qt
+            # REVIEW: re-enable once fix lands
+            # pkgs.pdf4qt
             pkgs.pdfchain
             pkgs.pdfcpu
             pkgs.pdfgrep
