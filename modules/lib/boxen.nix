@@ -63,7 +63,11 @@
         macvlanAddr = "00:2b:67:11:27:06";
         facter = ./facter-magnesium.json;
         isStation = true;
-        hasWideDisplay = true;
+        # hasWideDisplay = true;
+        userName = "alpro";
+        userDesc = "Alberto Peón Horrillo";
+        userEmail = "alberto@peon.contact";
+        githubUser = "Alberto-Peon";
         extraModules = [
           inputs.nixos-hardware.nixosModules.lenovo-thinkpad-t490
           { hardware.trackpoint.emulateWheel = false; }
@@ -88,10 +92,6 @@
         facter = ./facter-aluminium.json;
         isStation = true;
         diskDevice = "/dev/sda";
-        userName = "alpro";
-        userDesc = "Alberto Peón Horrillo";
-        userEmail = "alberto@peon.contact";
-        githubUser = "Alberto-Peon";
         extraModules = [
           inputs.nixos-hardware.nixosModules.apple-macbook-air-5
 
