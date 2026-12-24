@@ -186,6 +186,7 @@
             # TODO: finish setting up nheko and/or fractalfor Matrix comms
             # pkgs.nheko
             # pkgs.fractal
+            pkgs.signal-desktop
             pkgs.session-desktop
             pkgs.simplex-chat-desktop
 
