@@ -45,9 +45,6 @@
 
           enable = true;
 
-          # REVIEW: drop when Stylix catches up to track 27.05
-          enableReleaseChecks = false;
-
           polarity = "dark";
 
           # Either image or base16Scheme is required
