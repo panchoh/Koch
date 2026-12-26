@@ -520,11 +520,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798198005,
-        "narHash": "sha256-t14xMSez8GbHLJc1ZN+X1s1xQcZmaor+Tbjhg5WeeJ0=",
+        "lastModified": 1798301337,
+        "narHash": "sha256-mMkFI51qykggKq8Ad/dP+o3ezpJrFj6h3aGl+RGw6tU=",
         "owner": "NixOS",
         "repo": "nixos-hardware",
-        "rev": "59f3954e7d118fec6b5e002821e36bbf5d246bab",
+        "rev": "c9ac4ad6463f8ad06d145ba850c41260a1048df6",
         "type": "github"
       },
       "original": {
@@ -664,11 +664,11 @@
         "tinted-zed": "tinted-zed"
       },
       "locked": {
-        "lastModified": 1798241621,
-        "narHash": "sha256-zd/L+cAfFntSCH21UnCclwcpSAkP8e6x6fn4SF0v+38=",
+        "lastModified": 1798304031,
+        "narHash": "sha256-rFdp0X81n+HKbLali+Lnt+LwqnzIj0Pwu1ZR85QLv3M=",
         "owner": "nix-community",
         "repo": "stylix",
-        "rev": "a8619dc492ca595b21330e3b0b0ff2bc6fe1a5a8",
+        "rev": "ce3f08697e0f79d97bb4b45552e2667ad097e622",
         "type": "github"
       },
       "original": {
