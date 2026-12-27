@@ -224,6 +224,8 @@
 
                     git.neogit.enable = true;
 
+                    notes.orgmode.enable = true;
+
                     options = {
                       # Tab handling and autoindenting
                       autoindent = true;
