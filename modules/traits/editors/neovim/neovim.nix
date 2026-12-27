@@ -258,8 +258,12 @@
 
                     theme = {
                       enable = true;
-                      name = "dracula";
-                      style = "dark";
+                      default = "dracula";
+                      themes.dracula = {
+                        enable = true;
+                        # https://github.com/Mofiqul/dracula.nvim#-configuration
+                        setupOpts.italic_comment = true;
+                      };
                     };
 
                     treesitter.enable = true;
