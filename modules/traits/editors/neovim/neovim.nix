@@ -99,6 +99,7 @@
 
                     binds.whichKey.enable = true;
 
+                    # https://nvf.notashelf.dev/options.html?#option-vim.enableLuaLoader
                     # enableLuaLoader = true;
 
                     bell = "visual";
