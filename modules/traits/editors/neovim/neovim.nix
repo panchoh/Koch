@@ -196,9 +196,11 @@
                     ];
 
                     languages = {
-                      awk.enable = true;
+
                       enableFormat = true;
                       enableTreesitter = true;
+
+                      awk.enable = true;
                       bash.enable = true;
                       clang.enable = true;
 
@@ -228,6 +230,7 @@
                     notes.orgmode.enable = true;
 
                     options = {
+
                       # Tab handling and autoindenting
                       autoindent = true;
                       tabstop = 4;
