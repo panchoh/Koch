@@ -61,6 +61,7 @@
       {
         nixosConfig,
         lib,
+        pkgs,
         ...
       }:
 
@@ -69,10 +70,17 @@
       in
       {
         config = lib.mkIf cfg.enable {
-          home.sessionVariables = {
-            NH_ELEVATION_STRATEGY = "passwordless";
-            NH_SSHOPTS = "-l deploy";
-            NIX_SSHOPTS = "-l deploy";
+          home = {
+
+            packages = [
+              pkgs.dix # for nh
+            ];
+
+            sessionVariables = {
+              NH_ELEVATION_STRATEGY = "passwordless";
+              NH_SSHOPTS = "-l deploy";
+              NIX_SSHOPTS = "-l deploy";
+            };
           };
         };
       };
