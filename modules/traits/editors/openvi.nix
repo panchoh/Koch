@@ -37,7 +37,7 @@
 
               addOviDotExrc = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
                 verboseEcho Setting up .exrc
-                run echo set verbose showmode number tabstop=2 shiftwidth=2 expandtab > $HOME/.exrc
+                run echo set verbose showmode number tabstop=2 shiftwidth=2 expandtab cwerase > $HOME/.exrc
               '';
             };
           };
